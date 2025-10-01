@@ -8,14 +8,18 @@ import vezerlo.JopVezerlo;
 
 public class Mvc02KonzolEmber {
 
-    public static void main(String[] args) {
+    public Mvc02KonzolEmber() {
         CuiNezet nezet = new CuiNezet();
         //JopNezet nezet = new JopNezet();
         
         //EmberModell modell = new EmberModell(nezet.getNev(), nezet.getKor());
         EmberModell modell = new EmberModell();
         CuiVezerlo vezerlo = new CuiVezerlo(modell, nezet);
+        vezerlo.feladat();
         //JopVezerlo vezerlo = new JopVezerlo(modell, nezet);
     }
-    
+
+    public static void main(String[] args) {
+        new Mvc02KonzolEmber();
+    }
 }
