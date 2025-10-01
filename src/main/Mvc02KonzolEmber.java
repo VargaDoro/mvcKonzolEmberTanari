@@ -4,9 +4,11 @@ import javax.swing.SwingUtilities;
 import modell.EmberModell;
 import nezet.CuiNezet;
 import nezet.GuiNezet1;
+import nezet.GuiNezet2;
 import nezet.JopNezet;
 import vezerlo.CuiVezerlo;
 import vezerlo.GuiVezerlo1;
+import vezerlo.GuiVezerlo2;
 import vezerlo.JopVezerlo;
 
 public class Mvc02KonzolEmber {
@@ -20,10 +22,14 @@ public class Mvc02KonzolEmber {
         
         java.awt.EventQueue.invokeLater(new Runnable() {
             public void run() {
-                GuiNezet1 nezet = new GuiNezet1();
+                //GuiNezet1 nezet = new GuiNezet1();
                 /* itt is lehet, de inkább a vezérlő tegye*/
                 //nezet.setVisible(true);
-                GuiVezerlo1 vezerlo = new GuiVezerlo1(modell, nezet);
+                //GuiVezerlo1 vezerlo = new GuiVezerlo1(modell, nezet);
+                //vezerlo.feladat();
+                
+                GuiNezet2 nezet = new GuiNezet2();
+                GuiVezerlo2 vezerlo = new GuiVezerlo2(modell, nezet);
                 vezerlo.feladat();
             }
         });
