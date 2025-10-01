@@ -4,6 +4,10 @@ public class EmberModell {
     private String nev;
     private int kor;
 
+    public EmberModell() {
+        this("Nincs neve", 1);
+    }
+
     public EmberModell(String nev) {
         this(nev, 18);
     }

@@ -9,14 +9,13 @@ import vezerlo.JopVezerlo;
 public class Mvc02KonzolEmber {
 
     public static void main(String[] args) {
-        //CuiNezet nezet = new CuiNezet();
-        JopNezet nezet = new JopNezet();
-        nezet.nevBeker();
-        nezet.korBeker();
+        CuiNezet nezet = new CuiNezet();
+        //JopNezet nezet = new JopNezet();
         
-        EmberModell modell = new EmberModell(nezet.getNev(), nezet.getKor());
-        //CuiVezerlo vezerlo = new CuiVezerlo(modell, nezet);
-        JopVezerlo vezerlo = new JopVezerlo(modell, nezet);
+        //EmberModell modell = new EmberModell(nezet.getNev(), nezet.getKor());
+        EmberModell modell = new EmberModell();
+        CuiVezerlo vezerlo = new CuiVezerlo(modell, nezet);
+        //JopVezerlo vezerlo = new JopVezerlo(modell, nezet);
     }
     
 }

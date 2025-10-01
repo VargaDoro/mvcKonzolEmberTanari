@@ -11,8 +11,11 @@ public class CuiVezerlo {
         this.modell = modell;
         this.nezet = nezet;
         
-        modell.setNev(nezet.getNev());
-        modell.setKor(nezet.getKor());
+        String nev = nezet.nevBeker();
+        int kor = nezet.korBeker();
+        
+        modell.setNev(nev);
+        modell.setKor(kor);
         
         String kimenet = "%s kora: %d\n".formatted(modell.getNev(), modell.getKor());
         nezet.mutat(kimenet);

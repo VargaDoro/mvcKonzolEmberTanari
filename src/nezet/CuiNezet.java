@@ -3,34 +3,20 @@ package nezet;
 import java.util.Scanner;
 
 public class CuiNezet {
+
     private static final Scanner sc = new Scanner(System.in);
-    
-    private String nev;
-    private int kor;
-    
-    public void mutat(String uzenet){
+
+    public void mutat(String uzenet) {
         System.out.print(uzenet);
     }
-    
-    /* set */
-    public void nevBeker(){
+
+    public String nevBeker() {
         mutat("név: ");
-        nev = sc.nextLine();
+        return sc.nextLine();
     }
-    
-    /* set */
-    public void korBeker(){
+
+    public int korBeker() {
         mutat("kor: ");
-        kor =  sc.nextInt();
+        return sc.nextInt();
     }
-
-    public String getNev() {
-        return nev;
-    }
-
-    public int getKor() {
-        return kor;
-    }
-    
-    
 }
